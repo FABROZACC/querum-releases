@@ -1,3 +1,4 @@
+![Uploading Screenshot 2026-11-26 alle 19.59.49.png…]()
 # querum-releases
 Download di QUERUM: database SQLite e MySQL per Mac e Windows.
 
