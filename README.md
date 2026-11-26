@@ -30,8 +30,10 @@ QUERUM è **freeware**: gratuito, tutti i diritti riservati.
 Non si può modificare, rivendere o ridistribuire senza il permesso dell'autore.
 Il testo completo si legge durante l'installazione e in QUERUM › Informazioni › Licenza.
 
+|---|---|
+# QUERUM
 A program for creating and managing SQLite and MySQL databases, designed with beginners in mind too: SQL editor, ER diagram, Chen diagram, UML, query builder, import from CSV/Excel/JSON/XML, user guide and exercises.
-ENG ----
+
 ## Download
 
 Go to [Releases](https://github.com/FABROZACC/querum-releases/releases/latest) and choose the file for your computer:
