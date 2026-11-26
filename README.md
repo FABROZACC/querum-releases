@@ -4,7 +4,7 @@
 Download di QUERUM: database SQLite e MySQL per Mac e Windows.
 <img width="2547" height="1340" alt="Screenshot 2026-11-26 alle 20 27 29" src="https://github.com/user-attachments/assets/838ee118-0f9a-4c71-b8dd-db78111086d3" />
 
-# QUERUM
+# QUERUM ITA
 
 Programma per creare e gestire database **SQLite** e **MySQL**, pensato anche per chi comincia: editor SQL, diagramma ER, schema di Chen, UML, query builder, importazione da CSV/Excel/JSON/XML, guida ed esercizi.
 
@@ -30,8 +30,8 @@ QUERUM è **freeware**: gratuito, tutti i diritti riservati.
 Non si può modificare, rivendere o ridistribuire senza il permesso dell'autore.
 Il testo completo si legge durante l'installazione e in QUERUM › Informazioni › Licenza.
 
-|---|---|
-# QUERUM
+
+# QUERUM ENG
 A program for creating and managing SQLite and MySQL databases, designed with beginners in mind too: SQL editor, ER diagram, Chen diagram, UML, query builder, import from CSV/Excel/JSON/XML, user guide and exercises.
 
 ## Download
